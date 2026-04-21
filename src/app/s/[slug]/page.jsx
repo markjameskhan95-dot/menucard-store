@@ -6,7 +6,8 @@ export const revalidate = 3600;
 export const dynamicParams = true;
 
 export async function generateMetadata({ params }) {
-  const data = await getStoreBySlug(params.slug);
+  const { slug } = await params;
+  const data = await getStoreBySlug(slug);
   if (!data) return { title: 'Store not found' };
   const { store } = data;
   const url = `${SITE_URL}/s/${store.slug}`;
@@ -31,7 +32,8 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function Page({ params }) {
-  const data = await getStoreBySlug(params.slug);
+  const { slug } = await params;
+  const data = await getStoreBySlug(slug);
   if (!data) notFound();
 
   const { store, categories, products } = data;

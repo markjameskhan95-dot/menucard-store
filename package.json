@@ -2,7 +2,7 @@
   "name": "menucard-store",
   "version": "0.1.0",
   "private": true,
-  "description": "MenuCard public storefront (Next.js 14 App Router).",
+  "description": "MenuCard public storefront (Next.js 15 App Router).",
   "engines": {
     "node": ">=20"
   },
@@ -14,12 +14,12 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "14.2.18",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "next": "^15.5.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
-    "eslint": "^8.57.1",
-    "eslint-config-next": "14.2.18"
+    "eslint": "^9.14.0",
+    "eslint-config-next": "^15.5.6"
   }
 }
